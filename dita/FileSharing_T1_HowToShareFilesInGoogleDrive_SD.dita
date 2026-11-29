@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN"
+"task.dtd">
+<task id="FileSharing_T1_HowToShareFilesInGoogleDrive_SD">
+  <title>How to Share Files in Google Drive</title>
+
+  <shortdesc>Learn how to share files in Google Drive with specific people or
+  groups and configure general access through a sharing link.</shortdesc>
+
+  <prolog>
+    <author>Sara Davila</author>
+
+    <source format="html"
+    href="https://support.google.com/drive/answer/7166529"
+    scope="external">https://support.google.com/drive/answer/7166529</source>
+  </prolog>
+
+  <taskbody>
+    <context>Google Drive allows users to share files directly with specific
+    people or groups or provide access through a sharing link. Before sharing
+    a file, consider who needs access and what permissions they require. For
+    more information, see <xref format="dita"
+    href="FileSharing_C1_WhatAreSafeSharingPracticesInGoogleDrive_SD.dita"
+    scope="local">Safe Sharing Practices in Google Drive</xref>.</context>
+
+    <steps>
+      <step>
+        <cmd>Open <xref format="html" href="https://drive.google.com/"
+        scope="external">Google Drive</xref></cmd>
+      </step>
+
+      <step>
+        <cmd>Select the item. To share multiple items, hold Shift and select
+        them. </cmd>
+      </step>
+
+      <step>
+        <cmd>Click Share +. </cmd>
+
+        <info><image href="images/Google-drive-share.png">
+            <alt>Google Drive share button.</alt>
+          </image></info>
+      </step>
+
+      <step>
+        <cmd>Choose how you want to share the document.</cmd>
+
+        <choices>
+          <choice><b>To share with specific people or groups: </b>Enter the
+          recipient's email address or Google Group. Select Viewer, Commenter,
+          or Editor to assign their permissions. Check Notify people to send
+          an email notification, or uncheck it to share without notifying
+          them. Click Send or Share.</choice>
+
+          <choice><b>To share using a link: </b>Under General access, click
+          the down arrow and select who can access the file. <ul>
+              <li><b>Restricted: </b>Only people who have been given access
+              can open the file.</li>
+
+              <li><b>Anyone with the link: </b>Anyone on the internet who has
+              the link can open the file without signing in to a Google
+              Account. Anyone with the link can view it.</li>
+
+              <li><b>Your Organization (Work or school accounts only):</b>
+              Anyone at NC State can access the file, based on sharing levels
+              allowed by your administrator.</li>
+            </ul><text>Select the appropriate permission role, if available,
+          click Copy link, and click Done. Share the copied link with the
+          intended recipients.</text></choice>
+        </choices>
+
+        <info>Your Google Workspace administrator may restrict external
+        sharing. For more information, see <xref format="dita"
+        href="FileSharing_C2_WhatAreSharingLimitationsInGoogleDrive_SD.dita"
+        scope="local">Sharing Limitations in Google Drive</xref>.</info>
+      </step>
+    </steps>
+  </taskbody>
+</task>
