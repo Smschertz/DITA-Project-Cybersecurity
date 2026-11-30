@@ -2,10 +2,11 @@
 <!DOCTYPE task PUBLIC "-//OASIS//DTD DITA General Task//EN"
 "generalTask.dtd">
 <task id="EndpointSecurity_T1_HowToStrengthenEndpointSecurity_MM">
-  <title>How to strengthen endpoint security without adding new tools</title>
+  <title>How to strengthen your device protection (endpoint security) without
+  adding new tools</title>
 
   <taskbody>
-    <h3>Identity-first security</h3>
+    <subtitle>Identity-first security</subtitle>
 
     <steps>
       <step>
@@ -28,7 +29,7 @@
       </step>
     </steps>
 
-    <h3>Secure your operating systems and firmwire</h3>
+    <subtitle>Secure your operating systems and firmwire</subtitle>
 
     <steps>
       <step>
@@ -49,7 +50,7 @@
       </step>
     </steps>
 
-    <h3>Keep sensitive information secure</h3>
+    <subtitle>Keep sensitive information secure</subtitle>
 
     <steps>
       <step>
@@ -73,6 +74,22 @@
         daily workflows, set rules for what business information can be
         shared, stored, or processed in AI systems.</cmd>
       </step>
+    </steps>
+
+    <subtitle>Keep policies clean and consistent</subtitle>
+
+    <p>Even the best security stack can struggle to withstand policy chaos.
+    Overlapping rules, inherited group permissions, and ad-hoc exceptions
+    often leave bigger holes than missing software. Simplify policy management
+    through routine reviews and a documented configuration baseline.</p>
+
+    <steps>
+      <step>Consolidate redundant policies across platforms.</step>
+
+      <step>Set a quarterly “policy hygiene” review that checks roles,
+      retention rules, and encryption defaults.</step>
+
+      <step>Eliminate exceptions that no longer serve a purpose.</step>
     </steps>
   </taskbody>
 </task>

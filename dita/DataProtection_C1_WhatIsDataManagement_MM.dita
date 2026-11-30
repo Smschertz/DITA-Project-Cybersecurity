@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+"concept.dtd">
+<concept id="DataProtection_C1_WhatIsDataManagement_MM">
+  <title>What is Data Management?</title>
+
+  <conbody>
+    <p>Keeping your data safe is our number one priority. Because of this, we
+    have created a Data Management Policy which helps to ensure that data
+    remains safe. </p>
+
+    <p>This is a customized framework that classifies data based on a risk
+    assessment. This assessment score is then used to determine the steps
+    required to store and protect it safely. It is best practice to only
+    collect and store only the data that is absolutely necessary to support
+    business processes and activities that support the university mission. For
+    example, if you don’t need social security numbers, date of birth or any
+    particular type of sensitive data, do not collect or store them. </p>
+  </conbody>
+</concept>

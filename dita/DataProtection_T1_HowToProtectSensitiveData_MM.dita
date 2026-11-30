@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA General Task//EN"
+"generalTask.dtd">
+<task id="DataProtection_T1_HowToProtectSensitiveData_MM">
+  <title>How To protect Sensitive Data</title>
+
+  <taskbody>
+    <prereq>Here are some simple steps you can take to protect sensitive
+    data:</prereq>
+
+    <steps>
+      <step>
+        <cmd>Encrypt emails when sending from your NCSU email address to any
+        other organization on the Internet, using the trigger [encrypt] in the
+        subject line. This protects the contents of the message as it travels
+        across the internet to your intended recipient. Sending from an NCSU
+        email account to any other domain, such as @gmail.com, @yahoo.com,
+        @hotmail.com, etc. requires the email to travel across the Internet,
+        therefore encryption will provide a significant risk reduction.</cmd>
+      </step>
+
+      <step>
+        <cmd>Never leave your computer unattended without locking it first –
+        even if you will be nearby, or gone for a few minutes.</cmd>
+      </step>
+
+      <step>
+        <cmd>Use a password-protected screensaver.</cmd>
+      </step>
+
+      <step>
+        <cmd>Be aware of who is around your work area, and what they might
+        see. Don’t leave papers or documents out in plain sight that contain
+        personal or sensitive information.</cmd>
+      </step>
+
+      <step>
+        <cmd>Don’t post sensitive data on your office walls. This can include
+        names, birthdates, home phone numbers, and other seemly harmless data.
+        In the wrong hands it easily identifies a person and can be used
+        incorrectly.</cmd>
+      </step>
+
+      <step>
+        <cmd>Don’t keep sensitive data on shared devices. Store information on
+        departmental share drives or on encrypted drives.</cmd>
+      </step>
+
+      <step>
+        <cmd>Don’t save passwords when prompted to. It may be tempting to do
+        so, but if someone breaks into your machine, either physically or
+        virtually, they will be able to access anything you need a password
+        for without even knowing your password.</cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>

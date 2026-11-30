@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA General Task//EN"
+"generalTask.dtd">
+<task id="DataProtection_T2_HowToSecurelyCollaboarateWithExternalResources_MM">
+  <title>How To Securely Collaborate With External Resources</title>
+
+  <shortdesc>Recommendations for how NCSU students, staff and/or faculty
+  should collaborate with external colleagues.</shortdesc>
+
+  <taskbody>
+    <prereq>There are many situations where you may need to share files with
+    external parties. NCSU uses Google Workspace to handle its email accounts
+    which includes the cloud-based file management software, Google drive, and
+    Here are some guidelines for how you can safely do so.</prereq>
+
+    <steps>
+      <step>
+        <cmd>Always use name-based permissions.</cmd>
+      </step>
+
+      <substep>Avoid using “anyone with the link can access.” especially for
+      sensitive data as it leaves it accessible to bad actors. This option
+      could be considered for a document publicly shared for research and
+      reporting reasons.</substep>
+
+      <step>
+        <cmd>Consider not allowing colleagues with edit rights to change
+        permissions.</cmd>
+      </step>
+    </steps>
+
+    <h4>Collaborator with a Google account</h4>
+
+    <p>If your collaborator has a Google account, you can begin sharing files.
+    The Google account is needed for:</p>
+
+    <steps>
+      <step>
+        <cmd>Ongoing access to view or edit files Creating, uploading or
+        deleting files and folders</cmd>
+      </step>
+
+      <p>The account can be their institution’s Google account (preferred) or
+      one they create themselves.</p>
+    </steps>
+
+    <h5>Account permissions</h5>
+
+    <p>These work the same way for every institutional and personal Google
+    account. In most situations, store data in Google Shared Drives, where
+    permissions are determined by roles. See Shared Drives Access Levels. In
+    an unusual situation that requires storing data in a generic account
+    (using My Drive), use the normal My Drive permissions.</p>
+
+    <h4>Sharing Option 2: Collaborator without a Google account</h4>
+
+    <p>A collaborator without a Google account could create one in either of
+    two ways: Ideally, using their home institution’s email address, if
+    authorized. Using an existing email address. If using a non-Google
+    account, the collaborator:</p>
+
+    <steps>
+      <step>
+        <cmd>Can receive a collaboration invitation with a link to a shared
+        file.</cmd>
+      </step>
+
+      <step>
+        <cmd>Must use the PIN included in the email invitation to verify
+        identity. Will have only seven-day visitor access.</cmd>
+      </step>
+
+      <step>
+        <cmd>Can renew the seven-day access multiple times, reusing the email
+        and PIN each time to verify identity.</cmd>
+      </step>
+
+      <step>
+        <cmd>Can view, comment on, create or edit shared files or folders and
+        upload content, thanks to Google’s Share Documents with Visitors
+        feature.</cmd>
+      </step>
+
+      <step>
+        <cmd>Can share only folders and these file types: Google Docs, Sheets,
+        Slides, Sites, Images, PDFs and Office files</cmd>
+      </step>
+
+      <step>
+        <cmd>Cannot delete files and folders.</cmd>
+      </step>
+
+      <h4>Data management recommendations help to:</h4>
+
+      <step>
+        <cmd>Avoid data loss when people leave.</cmd>
+      </step>
+
+      <step>
+        <cmd>Store shared data in a Google Shared Drive instead of a shared
+        folder in My Drive.</cmd>
+      </step>
+
+      <step>
+        <cmd>Provide uninterrupted data sharing if the My Drive folder owner
+        leaves the project.</cmd>
+      </step>
+
+      <step>
+        <cmd>Manage data access easily in one place using Google Groups.</cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>
