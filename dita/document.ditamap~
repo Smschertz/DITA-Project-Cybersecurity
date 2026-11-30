@@ -59,9 +59,6 @@
     <topicref href="FileSharing_T3_HowToRemoveOrRestrictAccessInGoogleDrive_SD.dita"
               type="task"/>
 
-    <topicref href="FileSharing_C2_WhatAreSharingLimitationsInGoogleDrive_SD.dita"
-              type="concept"/>
-
     <topicref href="FileSharing_R1_LookUpFolderAccessInGoogleDrive_SD.dita"
               type="reference"/>
   </topicref>
@@ -113,7 +110,7 @@
     <topicref href="DataProtection_T1_HowToProtectSensitiveData_MM.dita"
               type="task"/>
 
-    <topicref href="DataProtection_T2_HowToSecurelyCollaboarateWithExternalResources_MM.dita"
+    <topicref href="DataProtection_T2_HowToSecurelyCollaborateWithExternalResources_MM.dita"
               type="task"/>
 
     <topicref href="DataProtection_T3_HowToWorkSecurelyInTheCloud_MM.dita"

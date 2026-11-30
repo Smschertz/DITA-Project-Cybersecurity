@@ -17,11 +17,12 @@
   </prolog>
 
   <taskbody>
-    <context>NC State provides a virtual private network (VPN) connection
-    through the Cisco Secure Client software. A VPN connection is typically
-    required when accessing sensitive information or using on-campus resources
-    from an off-campus connection. <p>The following instructions explain how
-    to install the Cisco Secure Client on Windows 10 or 11. </p><note><p>If
+    <context>NC State provides a <xref format="dita" href="glossary.dita#vpn"
+    scope="local">virtual private network (VPN)</xref> connection through the
+    Cisco Secure Client software. A VPN connection is typically required when
+    accessing sensitive information or using on-campus resources from an
+    off-campus connection. <p>The following instructions explain how to
+    install the Cisco Secure Client on Windows 10 or 11. </p><note><p>If
     you're using macOS, Linux, or a mobile device, please refer to NC State's
     <xref format="html"
     href="https://ncsu.service-now.com/sp?id=kb_article_view&amp;sysparm_article=KB0018300"
@@ -36,26 +37,25 @@
       </step>
 
       <step>
-        <cmd>Double click on the downloaded file to begin the installation.
-        </cmd>
+        <cmd>Double click on the downloaded file to begin the
+        installation.</cmd>
       </step>
 
       <step>
-        <cmd>Accept the End User License Agreement. </cmd>
+        <cmd>Accept the End User License Agreement.</cmd>
       </step>
 
       <step>
-        <cmd>Click on the Install button. </cmd>
+        <cmd>Click on the Install button.</cmd>
       </step>
 
       <step>
         <cmd>If you are prompted, allow the application to make changes on
-        your computer. </cmd>
+        your computer.</cmd>
       </step>
     </steps>
 
-    <result>The Cisco Secure Client will be added to your Start menu.
-    </result>
+    <result>The Cisco Secure Client will be added to your Start menu.</result>
 
     <postreq>After installing the Cisco Secure Client, you can follow the
     instructions on <xref format="dita"

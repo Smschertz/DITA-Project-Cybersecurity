@@ -15,12 +15,13 @@
   </prolog>
 
   <conbody>
-    <p>Software clickwrap agreements require a user to click “I agree” or “I
-    accept” before the software can be downloaded or installed. Clickwrap
-    agreements are legal and binding contracts and therefore are subject to
-    University contracting policy. Under this policy, these agreements may
-    only be entered into by someone who has authority to enter into a contract
-    binding the University.</p>
+    <p>Software <xref format="dita" href="glossary.dita#clickwrap"
+    scope="local">clickwrap agreements</xref> require a user to click “I
+    agree” or “I accept” before the software can be downloaded or installed.
+    Clickwrap agreements are legal and binding contracts and therefore are
+    subject to University contracting policy. Under this policy, these
+    agreements may only be entered into by someone who has authority to enter
+    into a contract binding the University.</p>
 
     <p>The Office of General Counsel has given Vendor Risk &amp; License
     Management authority to review and approve clickwrap agreements. As a

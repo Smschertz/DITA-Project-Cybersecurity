@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE glossgroup PUBLIC "-//OASIS//DTD DITA Glossary Group//EN"
+"glossgroup.dtd">
+<glossgroup id="glossary">
+  <title>Cybersecurity Glossary</title>
+
+  <glossentry id="clickwrap">
+    <glossterm>Clickwrap agreement</glossterm>
+
+    <glossdef>A legally binding software agreement that requires a user to
+    select “I agree” or “I accept” before downloading or installing
+    software.</glossdef>
+  </glossentry>
+
+  <glossentry id="email-authentication">
+    <glossterm>Email authentication</glossterm>
+
+    <glossdef>A process used to verify that an email was sent through
+    authorized email systems associated with its claimed sender.
+    Authentication does not guarantee that a message is safe.</glossdef>
+  </glossentry>
+
+  <glossentry id="endpoint-security">
+    <glossterm>Endpoint security</glossterm>
+
+    <glossdef>Endpoint security is the process of protecting devices like
+    workstations, servers, and other devices from malicious threats and
+    cyberattacks. Endpoint security software enables schools to protect
+    devices that students, faculty and staff use or servers that are either on
+    a network or in the cloud from cyber threats. </glossdef>
+  </glossentry>
+
+  <glossentry id="it-purchase">
+    <glossterm>IT Purchase</glossterm>
+
+    <glossdef>All information and communication technology products obtained
+    by the university to support its mission and that employs, stores or
+    transmits university data, integrates with university systems, or is used
+    by faculty, staff or students.</glossdef>
+  </glossentry>
+
+  <glossentry id="entra-id">
+    <glossterm>Microsoft Entra ID</glossterm>
+
+    <glossdef>NC State is transitioning to Microsoft Entra ID as its new
+    single sign-on (SSO) solution. The university has used Shibboleth as its
+    primary SSO solution for 18 years, giving campus a streamlined way to sign
+    in to multiple university resources. Switching to Entra ID helps the
+    university consolidate SSO to one industry-standard platform that
+    streamlines identity management with modern security standards and robust
+    integration possibilities. </glossdef>
+  </glossentry>
+
+  <glossentry id="phishing">
+    <glossterm>Phishing</glossterm>
+
+    <glossdef>Phishing is when a criminal tries to trick us into sharing
+    sensitive information or downloading malware. They may impersonate trusted
+    individuals, organizations and businesses. Phishing comes in many forms —
+    like email, text, shared Google Docs or even calendar invites. </glossdef>
+  </glossentry>
+
+  <glossentry id="public-devices">
+    <glossterm>Public devices</glossterm>
+
+    <glossdef>Public devices refer to computers or other smart devices that
+    are available for use in spaces used by a number of people. </glossdef>
+  </glossentry>
+
+  <glossentry id="shibboleth">
+    <glossterm>Shibboleth</glossterm>
+
+    <glossdef>The Shibboleth System is a standards based, open source software
+    package for web single sign-on across or within organizational boundaries.
+    </glossdef>
+  </glossentry>
+
+  <glossentry id="two-factor-authentication">
+    <glossterm>Two-factor authentication (2FA)</glossterm>
+
+    <glossdef>A security method that requires NC State users to verify their
+    identity using two different authentication factors before accessing an
+    account.</glossdef>
+  </glossentry>
+
+  <glossentry id="vpn">
+    <glossterm>Virtual Private Network (VPN)</glossterm>
+
+    <glossdef>The VPN service provides authorized users with network access to
+    internal campus resources while not connected to the university's network.
+    VPN services can include connecting remote locations (site-to-site), cloud
+    VPN services (AWS, Azure), and client software (Cisco Anyconnect), which
+    are used to connect when working remotely. </glossdef>
+  </glossentry>
+</glossgroup>

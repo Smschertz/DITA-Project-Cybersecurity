@@ -8,6 +8,13 @@
   including supported email applications and account availability.
   </shortdesc>
 
+  <prolog>
+    <author>Sara Davila</author>
+
+    <source
+    href="https://ncsu.service-now.com/sp?id=kb_article_view&amp;sysparm_article=KB0015528">https://ncsu.service-now.com/sp?id=kb_article_view&amp;sysparm_article=KB0015528</source>
+  </prolog>
+
   <refbody>
     <refsyn>NC State uses Gmail as its email provider for students, faculty,
     and staff. The NC State Help Desk only supports logging into gmail.com and

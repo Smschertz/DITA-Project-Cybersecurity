@@ -2,13 +2,61 @@
 <!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN"
 "task.dtd">
 <task id="SoftwareLicensing_T1_HowToRequestSoftwareApproval_SD">
-  <title/>
+  <title>How to Request Software Approval</title>
+
+  <shortdesc>Learn how to prepare and submit an IT Purchase Compliance (ITPC)
+  review request for an IT purchase at NC State.</shortdesc>
+
+  <prolog>
+    <author>Sara Davila</author>
+
+    <source format="html"
+    href="https://software.ncsu.edu/it-purchase-compliance/"
+    scope="external">https://software.ncsu.edu/it-purchase-compliance/</source>
+  </prolog>
 
   <taskbody>
+    <context>Some IT purchases require an IT Purchase Compliance (ITPC) review
+    before they can be completed. For information about which purchases
+    require review, see <xref format="dita"
+    href="SoftwareLicensing_C1_WhatIsAnITPurchase_SD.dita" scope="local">What
+    Is an IT Purchase?</xref></context>
+
     <steps>
       <step>
-        <cmd/>
+        <cmd>To request software approval, you must first identify a technical
+        contact to submit the ITPC request. This contact should be familiar
+        with the product.</cmd>
+      </step>
+
+      <step>
+        <cmd>Check the Reviewed IT Purchases list to see if your IT purchase
+        has already been reviewed int he past year. If so, contact VRLM for
+        approval evidence you can provide to Procurement with your
+        requisition.</cmd>
+      </step>
+
+      <step>
+        <cmd>Gather all necessary compliance information prior to submitting.
+        The review process may be delayed until all necessary information has
+        been provided. </cmd>
+      </step>
+
+      <step>
+        <cmd><xref format="html" href="https://app.processunity.net/ncstate"
+        scope="external">Submit an ITPC Request</xref></cmd>
       </step>
     </steps>
+
+    <result>Once all reviews have been completed, the requester will receive
+    notification of the approval status. If more than one product is available
+    that meets the needs of the department or college, the purchaser should
+    consider the one that best meets NC State’s compliance standards.
+    <note><p>The ITPC review process may take 2-12 weeks depending on
+    complexity, accuracy of supplied vendor contact information and the
+    vendor’s responsiveness. </p><p>Feel free to submit reviews early, even
+    before funding is established. This will allow the purchase process to
+    move quicker when you are finally ready to purchase. This is especially
+    important for end of fiscal year purchases.</p></note></result>
   </taskbody>
 </task>

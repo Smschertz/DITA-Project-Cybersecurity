@@ -26,9 +26,10 @@
 
     <steps>
       <step>
-        <cmd>Before downloading or installing any software that has a
-        clickwrap agreement on any university machine, users should first
-        verify that the clickwrap has been reviewed.</cmd>
+        <cmd>Before downloading or installing any software that has a <xref
+        format="dita" href="glossary.dita#clickwrap" scope="local">clickwrap
+        agreement</xref> on any university machine, users should first verify
+        that the clickwrap has been reviewed.</cmd>
 
         <substeps>
           <substep>

@@ -16,12 +16,14 @@
   </prolog>
 
   <taskbody>
-    <context>If you're unfamiliar with phishing, review <xref format="dita"
-    href="Phishing_C_PhishingAwareness_JB.dita" scope="local">Phishing
-    Awareness</xref> before following these steps. Suspicious emails might
-    include an unexpected email from an unverified sender, an email with a
-    malicious link, or an email requesting personal information. And one wrong
-    click or share puts our entire community’s data at risk.<note
+    <context>If you're unfamiliar with <xref format="dita"
+    href="glossary.dita#phishing" scope="local">phishing</xref>, review <xref
+    format="dita" href="Phishing_C_PhishingAwareness_JB.dita"
+    scope="local">Phishing Awareness</xref> before following these steps.
+    Suspicious emails might include an unexpected email from an unverified
+    sender, an email with a malicious link, or an email requesting personal
+    information. And one wrong click or share puts our entire community’s data
+    at risk.<note
     conref="Email_C1_WhatIsAGmailAlertMessage_SD.dita#Email_C1_WhatIsAGmailAlertMessage_SD/warning-banner"/></context>
 
     <steps>

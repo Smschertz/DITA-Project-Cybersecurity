@@ -21,7 +21,8 @@
     Awareness</xref> before following these steps. Suspicious emails might
     include an unexpected email from an unverified sender, an email with a
     malicious link, or an email requesting personal information. And one wrong
-    click or share puts our entire community’s data at risk.</context>
+    click or share puts our entire community’s data at risk.<note
+    conref="Email_C1_WhatIsAGmailAlertMessage_SD.dita#Email_C1_WhatIsAGmailAlertMessage_SD/warning-banner"/></context>
 
     <steps>
       <step>

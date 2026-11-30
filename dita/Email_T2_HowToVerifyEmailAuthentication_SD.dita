@@ -15,9 +15,11 @@
   </prolog>
 
   <taskbody>
-    <context>When an email isn't authenticated, that means Gmail doesn't know
-    if the message is coming from the person who appears to be sending it. If
-    you see a question mark next to the sender's name, the message isn't
+    <context>When an email isn't <xref format="dita"
+    href="glossary.dita#email-authentication"
+    scope="local">authenticated</xref>, that means Gmail doesn't know if the
+    message is coming from the person who appears to be sending it. If you see
+    a question mark next to the sender's name, the message isn't
     authenticated. If you see this, be careful about replying or downloading
     any attachments. <note type="important"><p>Messages that aren't
     authenticated aren't necessarily spam. Sometimes authentication doesn't
@@ -63,7 +65,7 @@
         When you contact them, provide a link to the <xref format="html"
         href="https://support.google.com/mail/answer/180707?hl=en&amp;co=GENIE.Platform%3DDesktop#zippy=%2Ccheck-gmail-messages"
         scope="external">Google help page</xref> so they can learn how to
-        authenticate their messages. </cmd>
+        authenticate their messages.</cmd>
       </step>
     </steps>
   </taskbody>

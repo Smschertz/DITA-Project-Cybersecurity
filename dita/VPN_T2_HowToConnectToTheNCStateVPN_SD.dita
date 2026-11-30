@@ -16,9 +16,10 @@
   </prolog>
 
   <taskbody>
-    <prereq>Before you connect to the NC State VPN, make sure that the Cisco
-    Secure Client has been installed on your device. If you haven't installed
-    the Cisco Secure Client, see <xref format="dita"
+    <prereq>Before you connect to the NC State <xref format="dita"
+    href="glossary.dita#vpn" scope="local">VPN</xref>, make sure that the
+    Cisco Secure Client has been installed on your device. If you haven't
+    installed the Cisco Secure Client, see <xref format="dita"
     href="VPN_T1_HowToInstallTheNCStateVPN_SD.dita" scope="local">How to
     Install the NC State VPN Client</xref>.</prereq>
 
@@ -34,7 +35,7 @@
       </step>
 
       <step>
-        <cmd>Enter vpn.ncsu.edu and select Connect. </cmd>
+        <cmd>Enter vpn.ncsu.edu and select Connect.</cmd>
 
         <info><image href="images/vpn.png">
             <alt>The Cisco Secure Client window showing vpn.ncsu.edu in the
@@ -58,9 +59,9 @@
 
         <info><ul>
             <li>Enter "push" into the second password field to receive a Duo
-            Push. Be sure to check the Duo Mobile app for the push. </li>
+            Push. Be sure to check the Duo Mobile app for the push.</li>
 
-            <li>Enter a code generated from the Duo Mobile app. </li>
+            <li>Enter a code generated from the Duo Mobile app.</li>
           </ul></info>
       </step>
 

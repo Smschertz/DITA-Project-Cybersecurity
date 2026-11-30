@@ -17,29 +17,28 @@
   </prolog>
 
   <conbody>
-    <p>The VPN (Virtual Private Network) service provides authorized users
-    with network access to internal campus resources while not connected to
-    the university's network. VPN services can include connecting remote
-    locations (site-to-site), cloud VPN services (AWS, Azure), and client
-    software (Cisco Anyconnect), which are used to connect when working
-    remotely.</p>
+    <p>The <xref format="dita" href="glossary.dita#vpn" scope="local">VPN
+    (Virtual Private Network)</xref> service provides authorized users with
+    network access to internal campus resources while not connected to the
+    university's network. VPN services can include connecting remote locations
+    (site-to-site), cloud VPN services (AWS, Azure), and client software
+    (Cisco Anyconnect), which are used to connect when working remotely.</p>
 
-    <p>This service is available to the entire campus community. </p>
+    <p>This service is available to the entire campus community.</p>
 
     <p>Features of the VPN include:</p>
 
     <p><ul>
         <li>Site-to-Site VPN to remote locations providing campus network
-        connectivity </li>
+        connectivity</li>
 
-        <li>Role-based client VPN for accessing internal campus resources
-        </li>
+        <li>Role-based client VPN for accessing internal campus resources</li>
 
-        <li>Full-Tunnel client VPN available upon request </li>
+        <li>Full-Tunnel client VPN available upon request</li>
 
-        <li>Cloud VPN </li>
+        <li>Cloud VPN</li>
 
-        <li>Lifecycle equipment upgrades </li>
+        <li>Lifecycle equipment upgrades</li>
 
         <li>Special Projects</li>
       </ul><note><p>For assistance with this service during normal business

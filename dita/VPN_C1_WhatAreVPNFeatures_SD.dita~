@@ -2,9 +2,61 @@
 <!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
 "concept.dtd">
 <concept id="VPN_C1_WhatAreVPNFeatures_SD">
-  <title/>
+  <title>NC State VPN Features</title>
+
+  <shortdesc>Learn more about NC State's Virtual Private Network (VPN), its
+  availability to students, faculty, and staff, and the features it provides
+  for accessing campus resources remotely.</shortdesc>
+
+  <prolog>
+    <author>Sara Davila</author>
+
+    <source format="html"
+    href="https://ncsu.service-now.com/sp?id=service_page&amp;service=0353292adb74fb08d3bc9c16db961973"
+    scope="external">https://ncsu.service-now.com/sp?id=service_page&amp;service=0353292adb74fb08d3bc9c16db961973</source>
+  </prolog>
 
   <conbody>
-    <p/>
+    <p>The VPN (Virtual Private Network) service provides authorized users
+    with network access to internal campus resources while not connected to
+    the university's network. VPN services can include connecting remote
+    locations (site-to-site), cloud VPN services (AWS, Azure), and client
+    software (Cisco Anyconnect), which are used to connect when working
+    remotely.</p>
+
+    <p>This service is available to the entire campus community. </p>
+
+    <p>Features of the VPN include:</p>
+
+    <p><ul>
+        <li>Site-to-Site VPN to remote locations providing campus network
+        connectivity </li>
+
+        <li>Role-based client VPN for accessing internal campus resources
+        </li>
+
+        <li>Full-Tunnel client VPN available upon request </li>
+
+        <li>Cloud VPN </li>
+
+        <li>Lifecycle equipment upgrades </li>
+
+        <li>Special Projects</li>
+      </ul><note><p>For assistance with this service during normal business
+    hours (M-F, 8-5), please call the NC State Help Desk at 919-515-HELP
+    (4357) or email help@ncsu.edu. To report an outage after hours, please
+    call 919-513-9675. </p></note></p>
+
+    <section><title>Getting Started with the VPN</title><p>To access campus
+    resources remotely using NC State's VPN client, refer to the following
+    instructions:</p><p><ul>
+        <li><xref format="dita"
+        href="VPN_T1_HowToInstallTheNCStateVPN_SD.dita"
+        scope="local">Installing the NC State VPN</xref></li>
+
+        <li><xref format="dita"
+        href="VPN_T2_HowToConnectToTheNCStateVPN_SD.dita"
+        scope="local">Connecting to the NC State VPN</xref></li>
+      </ul></p></section>
   </conbody>
 </concept>
