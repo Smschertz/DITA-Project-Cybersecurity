@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN"
+"task.dtd">
+<task id="FileSharing_T2_HowToChangeFileAccessInGoogleDrive_SD">
+  <title>How to Change File Access in Google Drive</title>
+
+  <shortdesc>Learn how to change existing sharing permissions for people,
+  groups, and links in Google Drive.</shortdesc>
+
+  <prolog>
+    <author>Sara Davila</author>
+
+    <source format="html"
+    href="https://support.google.com/drive/answer/7166529"
+    scope="external">https://support.google.com/drive/answer/7166529</source>
+  </prolog>
+
+  <taskbody>
+    <context>You can share the files and folders you store in Google Drive
+    with other people and choose whether they can view, comment on, or edit
+    your items. <note
+    conref="FileSharing_R1_LookUpFolderAccessInGoogleDrive_SD.dita#FileSharing_R1_LookUpFolderAccessInGoogleDrive_SD/folder-permissions"/></context>
+
+    <steps>
+      <step>
+        <cmd>Open <xref format="html"
+        href="https://drive.google.com/drive/u/0/home" scope="external">Google
+        Drive.</xref></cmd>
+      </step>
+
+      <step>
+        <cmd>Select the file whose access permissions you want to
+        change.</cmd>
+      </step>
+
+      <step>
+        <cmd>Click Share to open the sharing settings.</cmd>
+      </step>
+
+      <step>
+        <cmd>Choose the permissions you want to change:</cmd>
+
+        <choices>
+          <choice><b>For a specific person or group: </b>Find their name under
+          People with access, click the down arrow beside their current role,
+          and select Viewer, Commenter, or Editor.</choice>
+
+          <choice><b>For an existing sharing link: </b>Under General access,
+          use the permission-role dropdown to select Viewer, Commenter, or
+          Editor, as available.</choice>
+        </choices>
+
+        <info><image href="images/google-drive-change-permissions.png">
+            <alt>Permissions dropdown in Google Drive.</alt>
+          </image></info>
+      </step>
+
+      <step>
+        <cmd>Click Save or Done, depending on the sharing settings you
+        changed.</cmd>
+      </step>
+    </steps>
+
+    <postreq>To remove someone's access or apply additional sharing
+    restrictions, see <xref format="dita"
+    href="FileSharing_T3_HowToRemoveOrRestrictAccessInGoogleDrive_SD.dita"
+    scope="local">How to Remove or Restrict Access in Google.
+    Drive</xref>.</postreq>
+  </taskbody>
+</task>

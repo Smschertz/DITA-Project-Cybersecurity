@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN"
+"task.dtd">
+<task id="FileSharing_T3_HowToRemoveOrRestrictAccessInGoogleDrive_SD">
+  <title>How to Remove or Restrict Access in Google Drive</title>
+
+  <shortdesc>Learn how to remove someone's access to a shared Google Drive
+  item, restrict link sharing, or limit access to a folder.</shortdesc>
+
+  <prolog>
+    <author>Sara Davila</author>
+
+    <source format="html"
+    href="https://support.google.com/drive/answer/2494893"
+    scope="external">https://support.google.com/drive/answer/2494893</source>
+  </prolog>
+
+  <taskbody>
+    <context>Google Drive allows users with the appropriate permissions to
+    remove access to shared files and folders or restrict who can open them.
+    Before changing access settings, review who currently has permission to
+    access the item.<note
+    conref="FileSharing_R1_LookUpFolderAccessInGoogleDrive_SD.dita#FileSharing_R1_LookUpFolderAccessInGoogleDrive_SD/folder-permissions"/></context>
+
+    <steps>
+      <step>
+        <cmd>Open <xref format="html" href="https://drive.google.com/"
+        scope="external">Google Drive.</xref></cmd>
+      </step>
+
+      <step>
+        <cmd>Select the file or folder you want to manage and open the Share
+        menu.</cmd>
+      </step>
+
+      <step>
+        <cmd>Choose the action you want to perform:</cmd>
+
+        <choices>
+          <choice><b>Remove someone's access:</b> Under People with access,
+          find the person's name and click the down arrow next to it. Select
+          Remove access, then click Save.</choice>
+
+          <choice><b>Restrict access through a link:</b> Under General access,
+          click the down arrow and select Restricted. Click Done to save the
+          change.</choice>
+
+          <choice><b>Limit access to a folder: </b>For a folder, open Share,
+          then Settings, turn on Limit access, and click Back. Add or remove
+          specific people who should have access to the folder.</choice>
+        </choices>
+
+        <info><image href="images/google-drive-remove-access.png">
+            <alt>Google Drive option to change user permissions.</alt>
+          </image></info>
+      </step>
+    </steps>
+
+    <result>The selected access restrictions will be applied to the file or
+    folder.</result>
+  </taskbody>
+</task>

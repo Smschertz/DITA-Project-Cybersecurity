@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+"concept.dtd">
+<concept id="and_now_this_one_SoftwareLicensing_C2_WhatIsAClickwrapAgreement_SD">
+  <title>What is a Clickwrap Agreement?</title>
+
+  <shortdesc>Learn what clickwrap agreements are, why they require university
+  review, and what their approval statuses mean.</shortdesc>
+
+  <prolog>
+    <author>Sara Davila</author>
+
+    <source format="html" href="https://software.ncsu.edu/clickwraps/"
+    scope="external">https://software.ncsu.edu/clickwraps/</source>
+  </prolog>
+
+  <conbody>
+    <p>Software clickwrap agreements require a user to click “I agree” or “I
+    accept” before the software can be downloaded or installed. Clickwrap
+    agreements are legal and binding contracts and therefore are subject to
+    University contracting policy. Under this policy, these agreements may
+    only be entered into by someone who has authority to enter into a contract
+    binding the University.</p>
+
+    <p>The Office of General Counsel has given Vendor Risk &amp; License
+    Management authority to review and approve clickwrap agreements. As a
+    result, some of the most common clickwrap agreements have been reviewed
+    and a list has been compiled of the approved, conditionally approved and
+    denied agreements. Conditionally Approved clickwraps are approved, but
+    Software Licensing wants users to be aware that there are some risks
+    associated with using the product or conditions that have to be met..</p>
+
+    <p>Before downloading or installing any software on a university machine,
+    users should first verify that the product has been reviewed if it meets
+    the clickwrap criteria. <note id="approved-software"><p>Software that has
+    been purchased through the NCSU Purchasing Department is already approved
+    and needs no further review. </p></note><note id="clickwrap-support"
+    type="important"><p>Although software is included on the clickwrap list,
+    it does not imply support from OIT or any other college or department on
+    campus. Use of IT Resources and accessibility regulations also apply to
+    clickwrap software. </p></note></p>
+
+    <p>For instructions on checking an agreement's approval status or
+    requesting a review, see <xref format="dita"
+    href="SoftwareLicensing_T2_HowToRespondToClickwrapRequests_SD.dita"
+    scope="local">How to Respond to Clickwrap Agreements</xref>.</p>
+  </conbody>
+</concept>

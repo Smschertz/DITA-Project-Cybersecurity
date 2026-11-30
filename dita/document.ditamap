@@ -41,11 +41,11 @@
     <topicref href="Email_T2_HowToVerifyEmailAuthentication_SD.dita"
               type="task"/>
 
+    <topicref href="Email_T3_HowToAccessNCSUGmail_SD.dita" type="task"/>
+
     <topicref href="Email_C1_WhatIsAGmailAlertMessage_SD.dita" type="concept"/>
 
-    <topicref href="Email_R1_LookUpPhishing_SD.dita" type="reference"/>
-
-    <topicref href="Email_R2_LookUpEmailAccess_SD.dita" type="reference"/>
+    <topicref href="Email_R1_LookUpEmailAccess_SD.dita" type="reference"/>
   </topicref>
 
   <topicref href="FileSharing_C1_WhatAreSafeSharingPracticesInGoogleDrive_SD.dita"
@@ -58,9 +58,6 @@
 
     <topicref href="FileSharing_T3_HowToRemoveOrRestrictAccessInGoogleDrive_SD.dita"
               type="task"/>
-
-    <topicref href="FileSharing_C2_WhatAreSharingLimitationsInGoogleDrive_SD.dita"
-              type="concept"/>
 
     <topicref href="FileSharing_R1_LookUpFolderAccessInGoogleDrive_SD.dita"
               type="reference"/>
@@ -113,7 +110,7 @@
     <topicref href="DataProtection_T1_HowToProtectSensitiveData_MM.dita"
               type="task"/>
 
-    <topicref href="DataProtection_T2_HowToSecurelyCollaboarateWithExternalResources_MM.dita"
+    <topicref href="DataProtection_T2_HowToSecurelyCollaborateWithExternalResources_MM.dita"
               type="task"/>
 
     <topicref href="DataProtection_T3_HowToWorkSecurelyInTheCloud_MM.dita"
@@ -131,6 +128,8 @@
 
     <topicref href="AntiMalware_C2_MalwareSandbox_MM.dita" type="concept"/>
   </topicref>
+
+  <topicref href="glossary.dita#glossary"/>
 
   <reltable>
     <relheader>
@@ -224,7 +223,7 @@
 
     <relrow>
       <relcell>
-        <topicref href="DataProtection_T2_HowToSecurelyCollaboarateWithExternalResources_MM.dita"
+        <topicref href="DataProtection_T2_HowToSecurelyCollaborateWithExternalResources_MM.dita"
                   linking="sourceonly"/>
       </relcell>
 
@@ -237,16 +236,11 @@
     </relrow>
 
     <relrow>
-      <relcell>
-        <topicref href="Phishing_T_ReportingPhishing_JB.dita"
-                  linking="sourceonly"/>
-      </relcell>
+      <relcell/>
 
       <relcell/>
 
-      <relcell>
-        <topicref href="Email_R1_LookUpPhishing_SD.dita" linking="targetonly"/>
-      </relcell>
+      <relcell/>
     </relrow>
   </reltable>
 </map>

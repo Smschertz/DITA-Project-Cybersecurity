@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+"concept.dtd">
+<concept id="FileSharing_C1_WhatAreSafeSharingPracticesInGoogleDrive_SD">
+  <title>Safe Sharing Practices in Google Drive</title>
+
+  <shortdesc>Learn how to protect university information when sharing files
+  and folders in Google Drive.</shortdesc>
+
+  <prolog>
+    <author>Sara Davila</author>
+
+    <source format="html"
+    href="https://oit.ncsu.edu/2026/06/15/be-aware-of-what-you-share/"
+    scope="external">https://oit.ncsu.edu/2026/06/15/be-aware-of-what-you-share/</source>
+  </prolog>
+
+  <conbody>
+    <p>Google Workspace gives our campus community a space to learn, work and
+    collaborate. But being mindful of how you share within Google Drive goes a
+    long way toward protecting the university’s information. Set aside some
+    time to review your file and folder permissions, and remember these tips
+    as you continue to create Docs, Sheets and more.</p>
+
+    <p>When sharing files or folders in Google Drive, consider the following
+    practices:</p>
+
+    <ul>
+      <li><b>Limit access permissions: </b>When sharing a file or folder with
+      an individual or group, Editor is typically the default access setting.
+      Consider choosing Viewer or Commenter instead. And avoid general
+      sharing, like anyone at NC State or anyone with the link, unless
+      necessary.</li>
+
+      <li><b>Set an expiration date: </b>Automatic expiration dates are a
+      hands-off way to give access for a limited time.</li>
+
+      <li><b>Be wary of unexpected requests: </b>If you receive a notification
+      that someone you don’t know has requested access, do your research
+      before approving. If you think the request may be <xref format="dita"
+      href="Phishing_T_ReportingPhishing_JB.dita"
+      scope="local">phishing</xref>, report it to the Office of Information
+      Technology.</li>
+
+      <li><b>Understand data classifications</b>: NC State classifies data
+      into four categories based on sensitivity. Ultra-sensitive, or purple
+      data, is not allowed in Google Workspace.</li>
+    </ul>
+
+    <note id="sharing-permissions"><p>Grant only the permissions necessary for
+    the intended access. Consider Viewer or Commenter instead of Editor, and
+    avoid broad link sharing unless necessary.</p></note>
+
+    <p>For instructions on updating sharing permissions, see <xref
+    format="dita"
+    href="FileSharing_T2_HowToChangeFileAccessInGoogleDrive_SD.dita"
+    scope="local">How to Change File Access in Google Drive</xref>. To remove
+    someone's access or restrict sharing, see <xref format="dita"
+    href="FileSharing_T3_HowToRemoveOrRestrictAccessInGoogleDrive_SD.dita"
+    scope="local">How to Remove or Restrict Access in Google
+    Drive</xref>.<note><p>When sharing university information, be suspicious
+    of unexpected requests, take time to verify access permissions, and ask
+    for help when something seems unusual.</p></note></p>
+  </conbody>
+</concept>

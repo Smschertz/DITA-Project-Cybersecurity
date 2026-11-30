@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+"concept.dtd">
+<concept id="SoftwareLicensing_C1_WhatIsAnITPurchase_SD">
+  <title>What is an IT Purchase?</title>
+
+  <shortdesc>Learn what qualifies as an information technology (IT) purchase
+  at NC State and which types of technology products are included.</shortdesc>
+
+  <prolog>
+    <author>Sara Davila</author>
+
+    <source format="html"
+    href="https://software.ncsu.edu/it-purchase-compliance/"
+    scope="external">https://software.ncsu.edu/it-purchase-compliance/</source>
+  </prolog>
+
+  <conbody>
+    <p>An IT purchase is defined as all information and communication
+    technology products obtained by the university to support its mission and
+    that employs, stores or transmits university data, integrates with
+    university systems, or is used by faculty, staff or students. </p>
+
+    <p>IT purchases include:</p>
+
+    <p><ul>
+        <li>Software applications and operating systems </li>
+
+        <li>Web-based applications </li>
+
+        <li>Artificial Intelligence (AI) </li>
+
+        <li>Cloud-hosting services </li>
+
+        <li>Products that process electronic payments </li>
+
+        <li>Network and storage solutions </li>
+
+        <li>Integrated hardware such as endpoints connected to special purpose
+        devices </li>
+      </ul>For information about requesting an IT Purchase Compliance review,
+    see <xref format="dita"
+    href="SoftwareLicensing_T1_HowToRequestSoftwareApproval_SD.dita"
+    scope="local">How to Request Software Approval</xref>.</p>
+  </conbody>
+</concept>

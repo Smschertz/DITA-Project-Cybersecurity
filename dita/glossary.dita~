@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE glossgroup PUBLIC "-//OASIS//DTD DITA Glossary Group//EN"
+"glossgroup.dtd">
+<glossgroup id="glossary">
+  <title/>
+
+  <glossentry id="glossary-2">
+    <glossterm/>
+
+    <glossdef/>
+  </glossentry>
+
+  <glossentry id="glossary-3">
+    <glossterm/>
+
+    <glossdef/>
+  </glossentry>
+
+  <glossentry id="glossary-4">
+    <glossterm/>
+
+    <glossdef/>
+  </glossentry>
+</glossgroup>

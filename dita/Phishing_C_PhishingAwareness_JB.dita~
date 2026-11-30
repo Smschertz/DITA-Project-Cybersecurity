@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+"concept.dtd">
+<concept id="Phishing_C_PhishingAwareness_JB">
+  <title>Phishing</title>
+
+  <shortdesc>Learn what phishing is and how to protect yourself and others
+  from phishing attacks</shortdesc>
+
+  <prolog>
+    <author>JoyceLyn Bentley</author>
+
+    <source format="html"
+    href="https://ncsu.service-now.com/kb?sysparm_article=KB0023143&amp;id=kb_article_view&amp;sysparm_rank=2&amp;sysparm_tsqueryId=935996ea8300dfd0f78bf1647daad3bc"
+    scope="external">https://ncsu.service-now.com/kb?sysparm_article=KB0023143&amp;id=kb_article_view&amp;sysparm_rank=2&amp;sysparm_tsqueryId=935996ea8300dfd0f78bf1647daad3bc</source>
+  </prolog>
+
+  <conbody>
+    <p>Phishing is when a criminal tries to trick us into sharing sensitive
+    information or downloading malware. They may impersonate trusted
+    individuals, organizations and businesses. Phishing comes in many forms —
+    like email, text, shared Google Docs or even calendar invites. Scammers
+    often share links that can harm your device or send you to a fake website
+    or log-in page. And one wrong click or log in puts you and the university
+    at risk. Common scams that target our campus community include:
+    <li>University account issues</li> <li>Payroll and pension review
+    scams</li> <li>Student job offers</li> To avoid these and other phishing
+    scams, always remember these three tips:</p>
+  </conbody>
+</concept>
