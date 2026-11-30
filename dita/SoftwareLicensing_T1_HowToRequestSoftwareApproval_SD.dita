@@ -21,38 +21,73 @@
     review before they can be completed. For information about which purchases
     require review, see <xref format="dita"
     href="SoftwareLicensing_C1_WhatIsAnITPurchase_SD.dita" scope="local">What
-    Is an IT Purchase?</xref></context>
+    Is an IT Purchase?</xref><note><p>Gather all necessary compliance
+    information prior to submitting. The review process may be delayed until
+    all necessary information has been provided.</p></note></context>
 
     <steps>
       <step>
-        <cmd>To request software approval, you must first identify a technical
-        contact to submit the ITPC request. This contact should be familiar
-        with the product.</cmd>
-      </step>
-
-      <step>
         <cmd>Check the Reviewed IT Purchases list to see if your IT purchase
-        has already been reviewed int he past year. If so, contact VRLM for
+        has already been reviewed in the past year. If so, contact VRLM for
         approval evidence you can provide to Procurement with your
-        requisition.</cmd>
+        requisition</cmd>
       </step>
 
       <step>
-        <cmd>Gather all necessary compliance information prior to submitting.
-        The review process may be delayed until all necessary information has
-        been provided.</cmd>
+        <cmd>Log in to the <xref format="html"
+        href="http://go.ncsu.edu/ITPC-request" scope="external">ITPC
+        tool</xref> with your Unity ID and password. </cmd>
       </step>
 
       <step>
-        <cmd><xref format="html" href="https://app.processunity.net/ncstate"
-        scope="external">Submit an ITPC Request</xref></cmd>
+        <cmd>Confirm you are on the Workspace page. If not, select it from the
+        left-hand menu. </cmd>
+      </step>
+
+      <step>
+        <cmd>From the General menu, select My Requests to create a new request
+        and see status updates for previous requests. <image
+        href="images/Menu-MyRequest.png"/></cmd>
+      </step>
+
+      <step>
+        <cmd>Click New from the top menu bar. The initial required fields will
+        appear in the Request Record section. The request form is dynamic and
+        required fields may change based on information you enter.</cmd>
+      </step>
+
+      <step>
+        <cmd>Scroll down to the Request Info section. Your name will
+        automatically populate as the Requester. </cmd>
+      </step>
+
+      <step>
+        <cmd>Select your IT director and others who need to be notified about
+        the request status. If the user is not in the list, they will need to
+        log in to the ITPC tool with their Unity ID and password first. </cmd>
+      </step>
+
+      <step>
+        <cmd>In the Service Details section, confirm or update the Primary
+        Service Contact field. </cmd>
+      </step>
+
+      <step>
+        <cmd>Complete all remaining sections. Click save on the right to
+        confirm all required fields have been completed.</cmd>
+      </step>
+
+      <step>
+        <cmd>Once all required fields are filled out, click Submit Request.
+        Requests cannot be edited after submission. </cmd>
       </step>
     </steps>
 
-    <result>Once all reviews have been completed, the requester will receive
-    notification of the approval status. If more than one product is available
-    that meets the needs of the department or college, the purchaser should
-    consider the one that best meets NC State’s compliance standards.
+    <result>A confirmation email will be sent to you along with any additional
+    designated users. Once all reviews have been completed, the requester will
+    receive notification of the approval status. If more than one product is
+    available that meets the needs of the department or college, the purchaser
+    should consider the one that best meets NC State’s compliance standards.
     <note><p>The ITPC review process may take 2-12 weeks depending on
     complexity, accuracy of supplied vendor contact information and the
     vendor’s responsiveness. </p><p>Feel free to submit reviews early, even

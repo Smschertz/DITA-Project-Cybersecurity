@@ -16,8 +16,9 @@
   </prolog>
 
   <taskbody>
-    <context>Some IT purchases require an IT Purchase Compliance (ITPC) review
-    before they can be completed. For information about which purchases
+    <context>Some <xref format="dita" href="glossary.dita#it-purchase"
+    scope="local">IT purchases</xref> require an IT Purchase Compliance (ITPC)
+    review before they can be completed. For information about which purchases
     require review, see <xref format="dita"
     href="SoftwareLicensing_C1_WhatIsAnITPurchase_SD.dita" scope="local">What
     Is an IT Purchase?</xref></context>
@@ -39,7 +40,7 @@
       <step>
         <cmd>Gather all necessary compliance information prior to submitting.
         The review process may be delayed until all necessary information has
-        been provided. </cmd>
+        been provided.</cmd>
       </step>
 
       <step>
