@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN"
+"reference.dtd">
+<reference id="Phishing_R_ContactHelpDesk_JB">
+  <title>Contact the Help Desk</title>
+
+  <shortdesc>Contact information for the NC State Help Desk</shortdesc>
+
+  <prolog>
+    <author>JoyceLyn Bentley</author>
+
+    <source format="html" href="https://oit.ncsu.edu/help/"
+    scope="external">https://oit.ncsu.edu/help/</source>
+  </prolog>
+
+  <refbody>
+    <section><title>NC State Help Desk</title> <p>Get IT support by contacting
+    us through the NC State IT Service Portal or by calling 919.515.HELP. Open
+    Monday through Friday 8 a.m. to 5 p.m. </p></section>
+  </refbody>
+</reference>

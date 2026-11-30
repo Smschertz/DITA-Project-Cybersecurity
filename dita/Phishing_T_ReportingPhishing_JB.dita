@@ -32,6 +32,13 @@
             </image>
           </info></cmd>
       </step>
+
+      <step>
+        <cmd>Need additional help? <info>
+            <p><xref href="dita/Phishing_R_ContactHelpDesk_JB">Reach out to
+            IT</xref>.</p>
+          </info></cmd>
+      </step>
     </steps>
   </taskbody>
 </task>
