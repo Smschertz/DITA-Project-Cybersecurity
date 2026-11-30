@@ -27,7 +27,7 @@
 
             <li>Select Report phishing.</li>
 
-            <image href="/images/ReportPhishing.gif">
+            <image href="images/ReportPhishing.gif">
               <alt>report phishing gif</alt>
             </image>
           </info></cmd>
@@ -35,7 +35,7 @@
 
       <step>
         <cmd>Need additional help? <info>
-            <p><xref href="dita/Phishing_R_ContactHelpDesk_JB">Reach out to
+            <p><xref href="Phishing_R_ContactHelpDesk_JB.dita">Reach out to
             IT</xref>.</p>
           </info></cmd>
       </step>
