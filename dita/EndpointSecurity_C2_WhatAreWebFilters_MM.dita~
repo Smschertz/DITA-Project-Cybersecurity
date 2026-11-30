@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+"concept.dtd">
+<concept id="EndpointSecurity_T1_HowToStrengthenEndpointSecurity_MM">
+  <title>What are Web Filters?</title>
+
+  <conbody>
+    <p>Web Filters help administrators ensure web and content security across
+    the network, enabling them to create policies to block undesirable or
+    inappropriate content and applications from being accessed such as porn,
+    gambling, videos, social networks or shopping sites.</p>
+
+    <p>With Web Filters, administrators are able to monitor or control
+    searches across popular search engines including Google, YouTube, Ask,
+    Bing, and Yahoo. Additionally, they allow institutions like Universities
+    to enforce safe search behavior and log searches made by users.</p>
+  </conbody>
+</concept>
