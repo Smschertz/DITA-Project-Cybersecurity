@@ -19,9 +19,8 @@
     <context>Google Drive allows users with the appropriate permissions to
     remove access to shared files and folders or restrict who can open them.
     Before changing access settings, review who currently has permission to
-    access the item.<note><p>Removing someone's direct access may not prevent
-    them from opening an item if they still have access through a shared
-    folder, group, or general sharing setting.</p></note></context>
+    access the item.<note
+    conref="FileSharing_R1_LookUpFolderAccessInGoogleDrive_SD.dita#FileSharing_R1_LookUpFolderAccessInGoogleDrive_SD/folder-permissions"/></context>
 
     <steps>
       <step>

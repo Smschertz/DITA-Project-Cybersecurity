@@ -21,7 +21,8 @@
     a file, consider who needs access and what permissions they require. For
     more information, see <xref format="dita"
     href="FileSharing_C1_WhatAreSafeSharingPracticesInGoogleDrive_SD.dita"
-    scope="local">Safe Sharing Practices in Google Drive</xref>.</context>
+    scope="local">Safe Sharing Practices in Google Drive</xref>.<note
+    conref="FileSharing_C1_WhatAreSafeSharingPracticesInGoogleDrive_SD.dita#FileSharing_C1_WhatAreSafeSharingPracticesInGoogleDrive_SD/sharing-permissions"/></context>
 
     <steps>
       <step>
@@ -31,11 +32,11 @@
 
       <step>
         <cmd>Select the item. To share multiple items, hold Shift and select
-        them. </cmd>
+        them.</cmd>
       </step>
 
       <step>
-        <cmd>Click Share +. </cmd>
+        <cmd>Click Share +.</cmd>
 
         <info><image href="images/Google-drive-share.png">
             <alt>Google Drive share button.</alt>

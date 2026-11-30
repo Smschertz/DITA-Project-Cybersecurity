@@ -18,11 +18,8 @@
   <taskbody>
     <context>You can share the files and folders you store in Google Drive
     with other people and choose whether they can view, comment on, or edit
-    your items. <note><p>Files within shared folders may inherit access
-    permissions from their parent folders. To learn more about folder access,
-    see <xref format="dita"
-    href="FileSharing_R1_LookUpFolderAccessInGoogleDrive_SD.dita"
-    scope="local">Folder Access in Google Drive</xref>.</p></note></context>
+    your items. <note
+    conref="FileSharing_R1_LookUpFolderAccessInGoogleDrive_SD.dita#FileSharing_R1_LookUpFolderAccessInGoogleDrive_SD/folder-permissions"/></context>
 
     <steps>
       <step>
@@ -64,8 +61,10 @@
       </step>
     </steps>
 
-    <postreq>To remove someone's access or apply additional sharing
-    restrictions, see <xref format="dita"
+    <postreq><note
+    conref="FileSharing_C1_WhatAreSafeSharingPracticesInGoogleDrive_SD.dita#FileSharing_C1_WhatAreSafeSharingPracticesInGoogleDrive_SD/sharing-permissions"/>To
+    remove someone's access or apply additional sharing restrictions, see
+    <xref format="dita"
     href="FileSharing_T3_HowToRemoveOrRestrictAccessInGoogleDrive_SD.dita"
     scope="local">How to Remove or Restrict Access in Google.
     Drive</xref>.</postreq>

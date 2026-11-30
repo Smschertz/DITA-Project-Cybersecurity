@@ -30,42 +30,44 @@
     they can view, comment on, or edit your items. </p><ul>
         <li><b>Viewer: </b>People can view the file or folder and open all
         files within a shared folder. They cannot make changes, add comments,
-        or share the item. </li>
+        or share the item.</li>
 
         <li><b>Commenter:</b> People can make comments and suggestions on
         files. For shared folders, commenters can view and add comments to
         individual files inside, but cannot modify folder structure or share
-        items. </li>
+        items.</li>
 
         <li><b>Editor: </b>People can open, edit, delete, or move any files
         within the folder, as well as add new files. Editors can also change
-        permissions and share items with others by default. </li>
+        permissions and share items with others by default.</li>
       </ul></section>
 
-    <section><title>Inherited Folder Permissions</title><p>When you share a
-    folder, all files and subfolders inside it inherit those same sharing
-    permissions. </p><ul>
+    <section><title>Inherited Folder Permissions</title><note
+    id="folder-permissions"><p>Files within shared folders will inherit access
+    permissions from their parent folders. Confirm the parent-folder
+    permissions when changing or restricting access to individual
+    files.</p></note><ul>
         <li>You cannot give someone less access to a specific file than they
         have to its parent folder. <ul>
             <li>For example, if someone is an Editor on a folder, you cannot
-            make them a Viewer of a single file inside it. </li>
+            make them a Viewer of a single file inside it.</li>
 
             <li>If you try to reduce their access for a single file, Google
             Drive will prompt you to change their permissions at the folder
-            level instead. </li>
+            level instead.</li>
           </ul></li>
 
         <li>If a specific file needs more restrictive permissions, you have
         two options:<ul>
             <li>You can move the file to a new or different folder. When you
             move the file to a folder that you own, you can control its
-            sharing settings. </li>
+            sharing settings.</li>
 
             <li>You can move the file to a dedicated, limited-access folder.
             Learn how to limit access to folders. <note><p>Create a shortcut
             to the file in its original location so others can still easily
             find it.</p></note></li>
-          </ul> </li>
+          </ul></li>
       </ul></section>
   </refbody>
 </reference>
