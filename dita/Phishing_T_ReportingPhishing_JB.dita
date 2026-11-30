@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN"
+"task.dtd">
+<task id="Phishing_T_ReportingPhishing_JB">
+  <title>Reporting Phishing</title>
+
+  <shortdesc>Learn how to report phishing.</shortdesc>
+
+  <prolog>
+    <author>JoyceLyn Bentley</author>
+
+    <source format="html"
+    href="https://ncsu.service-now.com/kb?sysparm_article=KB0023143&amp;id=kb_article_view&amp;sysparm_rank=2&amp;sysparm_tsqueryId=935996ea8300dfd0f78bf1647daad3bc"
+    scope="external">https://ncsu.service-now.com/kb?sysparm_article=KB0023143&amp;id=kb_article_view&amp;sysparm_rank=2&amp;sysparm_tsqueryId=935996ea8300dfd0f78bf1647daad3bc</source>
+  </prolog>
+
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>Use Gmail’s built-in reporting feature. These reports will go
+        directly to the Office of Information Technology’s Cybersecurity
+        Operations team. <info>
+            <li>1. On a computer, open the suspicious email.</li>
+
+            <li>2. Click the More option (three vertical dots) at the
+            top-right corner.</li>
+
+            <li>3. Select Report phishing.</li>
+
+            <image href="dita/images/Reporting Phishing.gif">
+              <alt>repoting phishing gif</alt>
+            </image>
+          </info></cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>

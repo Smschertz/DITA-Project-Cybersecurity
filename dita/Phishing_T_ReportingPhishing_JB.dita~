@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN"
+"task.dtd">
+<task id="Phishing_T_ReportingPhishing_JB">
+  <title>Reporting Phishing</title>
+
+  <shortdesc>Learn how to report phishing.</shortdesc>
+
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>Use Gmail’s built-in reporting feature. These reports will go
+        directly to the Office of Information Technology’s Cybersecurity
+        Operations team. <info>
+            <li>1. On a computer, open the suspicious email.</li>
+
+            <li>2. Click the More option (three vertical dots) at the
+            top-right corner.</li>
+
+            <li>3. Select Report phishing.</li>
+
+            <image href="dita/images/Reporting Phishing.gif">
+              <alt>repoting phishing gif</alt>
+            </image>
+          </info></cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>
