@@ -24,8 +24,8 @@
     recipients.</p>
 
     <p>For additional guidance on recognizing suspicious messages, see <xref
-    href="Email_T1_HowToAvoidSuspiciousEmails_SD.dita">How to Avoid Suspicious
-    Emails</xref>.</p>
+    format="dita" href="Email_T1_HowToAvoidSuspiciousEmails_SD.dita"
+    scope="local">How to Avoid Suspicious Emails</xref>.</p>
 
     <fig>
       <title>Example of a Gmail Warning Banner</title>
@@ -55,9 +55,9 @@
         <li>If you suspect the email is malicious or a phishing attempt, do
         not interact with the content, any links, or any attachments. Report
         the email as phishing by selecting the "Report phishing" button or
-        following NC State's <xref
-        href="Phishing_T_ReportingPhishing_JB.dita">phishing reporting
-        process</xref>.</li>
+        following NC State's <xref format="dita"
+        href="Phishing_T_ReportingPhishing_JB.dita" scope="local">phishing
+        reporting process</xref>.</li>
       </ul><note type="important"><p>Keep in mind that the absence of a
     warning banner in Gmail does not guarantee that an email is safe.
     Suspicious and malicious emails may bypass automated detection. The

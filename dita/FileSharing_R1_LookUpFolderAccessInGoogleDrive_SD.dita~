@@ -2,11 +2,70 @@
 <!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN"
 "reference.dtd">
 <reference id="FileSharing_R1_LookUpFolderAccessInGoogleDrive_SD">
-  <title/>
+  <title>Google Drive Folder Access and Permissions</title>
+
+  <shortdesc>Look up folder sharing permissions in Google Drive and understand
+  how access roles and inherited permissions affect files within shared
+  folders.</shortdesc>
+
+  <prolog>
+    <author>Sara Davila</author>
+
+    <source format="html"
+    href="https://support.google.com/drive/answer/7166529"
+    scope="external">https://support.google.com/drive/answer/7166529</source>
+  </prolog>
 
   <refbody>
-    <refsyn/>
+    <section><title>Find Who Has Access</title><p>To view who has access to a
+    folder in Google Drive, right-click the folder and select File
+    Information, then Details. In the details panel, select Manage access to
+    view the folder's sharing permissions.</p><p><image
+        href="images/Google-drive-folder-permissions.png">
+        <alt>Google Drive folder information details.</alt>
+      </image></p></section>
 
-    <section><title/><p/></section>
+    <section><title>Folder Access Roles</title><p>You can share the files and
+    folders you store in Google Drive with other people and choose whether
+    they can view, comment on, or edit your items. </p><ul>
+        <li><b>Viewer: </b>People can view the file or folder and open all
+        files within a shared folder. They cannot make changes, add comments,
+        or share the item. </li>
+
+        <li><b>Commenter:</b> People can make comments and suggestions on
+        files. For shared folders, commenters can view and add comments to
+        individual files inside, but cannot modify folder structure or share
+        items. </li>
+
+        <li><b>Editor: </b>People can open, edit, delete, or move any files
+        within the folder, as well as add new files. Editors can also change
+        permissions and share items with others by default. </li>
+      </ul></section>
+
+    <section><title>Inherited Folder Permissions</title><p>When you share a
+    folder, all files and subfolders inside it inherit those same sharing
+    permissions. </p><ul>
+        <li>You cannot give someone less access to a specific file than they
+        have to its parent folder. <ul>
+            <li>For example, if someone is an Editor on a folder, you cannot
+            make them a Viewer of a single file inside it. </li>
+
+            <li>If you try to reduce their access for a single file, Google
+            Drive will prompt you to change their permissions at the folder
+            level instead. </li>
+          </ul></li>
+
+        <li>If a specific file needs more restrictive permissions, you have
+        two options:<ul>
+            <li>You can move the file to a new or different folder. When you
+            move the file to a folder that you own, you can control its
+            sharing settings. </li>
+
+            <li>You can move the file to a dedicated, limited-access folder.
+            Learn how to limit access to folders. <note><p>Create a shortcut
+            to the file in its original location so others can still easily
+            find it.</p></note></li>
+          </ul> </li>
+      </ul></section>
   </refbody>
 </reference>

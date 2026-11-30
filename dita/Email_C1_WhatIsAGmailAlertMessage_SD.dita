@@ -58,9 +58,9 @@
         following NC State's <xref format="dita"
         href="Phishing_T_ReportingPhishing_JB.dita" scope="local">phishing
         reporting process</xref>.</li>
-      </ul><note type="important"><p>Keep in mind that the absence of a
-    warning banner in Gmail does not guarantee that an email is safe.
-    Suspicious and malicious emails may bypass automated detection. The
+      </ul><note id="warning-banner" type="important"><p>Keep in mind that the
+    absence of a warning banner in Gmail does not guarantee that an email is
+    safe. Suspicious and malicious emails may bypass automated detection. The
     availability and appearance of the warning banner may also look different
     across devices or other email applications.</p></note></p></section>
   </conbody>
