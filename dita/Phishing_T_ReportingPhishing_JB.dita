@@ -20,12 +20,12 @@
         <cmd>Use Gmail’s built-in reporting feature. These reports will go
         directly to the Office of Information Technology’s Cybersecurity
         Operations team. <info>
-            <li>1. On a computer, open the suspicious email.</li>
+            <li>On a computer, open the suspicious email.</li>
 
-            <li>2. Click the More option (three vertical dots) at the
-            top-right corner.</li>
+            <li>Click the More option (three vertical dots) at the top-right
+            corner.</li>
 
-            <li>3. Select Report phishing.</li>
+            <li>Select Report phishing.</li>
 
             <image href="dita/images/Reporting Phishing.gif">
               <alt>repoting phishing gif</alt>
