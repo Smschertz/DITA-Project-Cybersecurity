@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN"
+"task.dtd">
+<task id="2FA_T_AddingNewDevice_JB">
+  <title>Adding a New Device to Duo</title>
+
+  <prolog>
+    <author>JoyceLyn Bentley</author>
+
+    <source format="html"
+    href="https://ncsu.service-now.com/kb?id=kb_article_view&amp;sysparm_article=KB0016403"
+    source="external">https://ncsu.service-now.com/kb?id=kb_article_view&amp;sysparm_article=KB0016403</source>
+  </prolog>
+
+  <shortdesc>
+    <p>You can enroll a new device, including devices with a new phone number,
+    tablets, and security keys, by following the instructions below.</p>
+  </shortdesc>
+
+  <note type="important">
+    <p>If you are trying to reconnect the Duo Mobile app to a new device with
+    the same phone number, then you should follow the <xref format="html"
+    href="https://ncsu.service-now.com/sp?id=kb_article_view&amp;sysparm_article=KB0012682">instructions
+    to reactivate the Duo Mobile app.</xref></p>
+  </note>
+
+  <taskbody>
+    <p>Access the Duo Device Management Page</p>
+
+    <steps>
+      <step>
+        <cmd>
+          <p><xref format="html" href="https://go.ncsu.edu/duoenroll/"> Visit
+          the Duo Device Management page.</xref>We recommend that you visit
+          this page on a computer if possible so you can use your phone or
+          tablet to scan a QR code.</p>
+        </cmd>
+      </step>
+
+      <step>
+        <cmd>
+          <p>Sign in with your Unity ID and password.</p>
+        </cmd>
+      </step>
+
+      <step>
+        <cmd>
+          <p>Sign in with Duo.</p>
+
+          <li>Use another device (e.g., tablet, or phone) that is already
+          enrolled in Duo.</li>
+
+          <li>Call the NC State Help Desk at 919-515-4357 (HELP) for a Duo
+          bypass code.</li>
+        </cmd>
+      </step>
+
+      <step>
+        <cmd>
+          <p>Select the Add a device tile.</p>
+        </cmd>
+      </step>
+
+      <step>
+        <cmd>
+          <p>Select the type of device that you are trying to enroll.</p>
+
+          <li>If you are enrolling your phone or tablet in the Duo Mobile app,
+          select Duo Mobile.</li>
+        </cmd>
+      </step>
+
+      <step>
+        <cmd>
+          <p>Follow the on-screen instructions to finish enrolling your
+          device.</p>
+        </cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>

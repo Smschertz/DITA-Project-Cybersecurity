@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+"concept.dtd">
+<concept id="Network_C_NetworkConnection_JB">
+  <title>NC State Wireless Networks</title>
+
+  <shortdesc>Internet connection on NC State's campus.</shortdesc>
+
+  <prolog>
+    <author>JoyceLyn Bentley</author>
+
+    <source format="html"
+    href="https://ncsu.service-now.com/sp?id=kb_article_view&amp;sysparm_article=KB0015309"
+    scope="external">https://ncsu.service-now.com/sp?id=kb_article_view&amp;sysparm_article=KB0015309</source>
+  </prolog>
+
+  <conbody>
+    <p>There are three main wireless networks offered around campus: ncsu,
+    ncsu-guest, and eduroam.</p>
+
+    <p>NC State strongly encourages you to enroll your device in <xref format="dita" href="Network_T_HowtoConnecttoEDURoam_JB.dita"> eduroam if your
+    device is eligible</xref> (e.g., laptops, phones, and tablets). The
+    eduroam network is secure and encrypted. You can connect devices that
+    aren't eligible to connect to eduroam (e.g., gaming consoles, smart TVs,
+    and other multimedia devices) to the ncsu network. The ncsu network is
+    unencrypted and should not be used for sensitive work.</p>
+
+    <p>See <xref format="dita" href="VPN_C1_WhatAreVPNFeatures_SD.dita">NC State VPN
+    Features</xref>for accessing sensitive information on NC State's
+    network</p>
+  </conbody>
+</concept>
