@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN"
+"reference.dtd">
+<reference id="2FA_R_DuoMobileApp_JB">
+  <title>What is Duo Mobile?"</title>
+
+  <shortdesc>Duo Mobile helps keep you account secure.</shortdesc>
+
+  <prolog>
+    <author>JoyceLyn Bentley</author>
+
+    <source format="html"
+    href="https://duo.com/product/multi-factor-authentication-mfa/duo-mobile-app"
+    scope="external">https://duo.com/product/multi-factor-authentication-mfa/duo-mobile-app</source>
+  </prolog>
+
+  <refbody>
+    <section><title>Duo Mobile 2FA App</title><p>The Duo Mobile App helps keep
+    your account information secure by verifying your identity through push
+    notifications to your personal device. It's a precautionary method to
+    prevent malicious actors from accessing your personal information. You
+    should never approve login notifications that you did not attempt.</p>
+    <p>The Duo Mobile App is available to download for free from the Apple App
+    Store and Google Play.</p></section>
+  </refbody>
+</reference>
