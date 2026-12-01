@@ -7,59 +7,62 @@
   <shortdesc>Recommendations for how NCSU students, staff and/or faculty
   should collaborate with external colleagues.</shortdesc>
 
+  <prolog>
+    <author>Monique McIntosh</author>
+
+    <source format="html"
+    href="https://ncsu.service-now.com/sp?sysparm_article=KB0028570&amp;id=kb_article_view&amp;sysparm_rank=1&amp;sysparm_tsqueryId=6cac855183109bd8f78bf1647daad327"
+    scope="external">https://ncsu.service-now.com/sp?sysparm_article=KB0028570&amp;id=kb_article_view&amp;sysparm_rank=1&amp;sysparm_tsqueryId=6cac855183109bd8f78bf1647daad327</source>
+  </prolog>
+
   <taskbody>
-    <prereq>There are many situations where you may need to share files with
+    <context>There are many situations where you may need to share files with
     external parties. NCSU uses Google Workspace to handle its email accounts
     which includes the cloud-based file management software, Google drive, and
-    Here are some guidelines for how you can safely do so.</prereq>
+    Here are some guidelines for how you can safely do so.</context>
 
-    <steps>
+    <steps-unordered>
       <step>
         <cmd>Always use name-based permissions.</cmd>
-      </step>
 
-      <substep>Avoid using “anyone with the link can access.” especially for
-      sensitive data as it leaves it accessible to bad actors. This option
-      could be considered for a document publicly shared for research and
-      reporting reasons.</substep>
+        <info>Avoid using “anyone with the link can access.” especially for
+        sensitive data as it leaves it accessible to bad actors. This option
+        could be considered for a document publicly shared for research and
+        reporting reasons.</info>
+      </step>
 
       <step>
         <cmd>Consider not allowing colleagues with edit rights to change
         permissions.</cmd>
       </step>
-    </steps>
 
-    <h4>Collaborator with a Google account</h4>
+      <stepsection>Instructions for a Collaborator with a Google
+      account</stepsection>
 
-    <p>If your collaborator has a Google account, you can begin sharing files.
-    The Google account is needed for:</p>
-
-    <steps>
       <step>
-        <cmd>Ongoing access to view or edit files Creating, uploading or
-        deleting files and folders</cmd>
+        <cmd>If your collaborator has a Google account, you can begin sharing
+        files immediately. This account is needed to facilitate ongoing access
+        to view or edit files, to create, upload or delete files and
+        folders</cmd>
       </step>
 
-      <p>The account can be their institution’s Google account (preferred) or
-      one they create themselves.</p>
-    </steps>
+      <step>
+        <cmd>Account permissions</cmd>
 
-    <h5>Account permissions</h5>
+        <info>These work the same way for every institutional and personal
+        Google account. In most situations, store data in Google Shared
+        Drives, where permissions are determined by roles. See Shared Drives
+        Access Levels. In an unusual situation that requires storing data in a
+        generic account (using My Drive), use the normal My Drive
+        permissions.</info>
+      </step>
 
-    <p>These work the same way for every institutional and personal Google
-    account. In most situations, store data in Google Shared Drives, where
-    permissions are determined by roles. See Shared Drives Access Levels. In
-    an unusual situation that requires storing data in a generic account
-    (using My Drive), use the normal My Drive permissions.</p>
+      <stepsection>Sharing Option 2: Collaborator without a Google account
+      <info>A collaborator without a Google account could create one in either
+      of two ways: Ideally, using their home institution’s email address, if
+      authorized. Using an existing email address. If using a non-Google
+      account, the collaborator:</info></stepsection>
 
-    <h4>Sharing Option 2: Collaborator without a Google account</h4>
-
-    <p>A collaborator without a Google account could create one in either of
-    two ways: Ideally, using their home institution’s email address, if
-    authorized. Using an existing email address. If using a non-Google
-    account, the collaborator:</p>
-
-    <steps>
       <step>
         <cmd>Can receive a collaboration invitation with a link to a shared
         file.</cmd>
@@ -90,7 +93,7 @@
         <cmd>Cannot delete files and folders.</cmd>
       </step>
 
-      <h4>Data management recommendations help to:</h4>
+      <stepsection>Data management recommendations help to:</stepsection>
 
       <step>
         <cmd>Avoid data loss when people leave.</cmd>
@@ -109,6 +112,6 @@
       <step>
         <cmd>Manage data access easily in one place using Google Groups.</cmd>
       </step>
-    </steps>
+    </steps-unordered>
   </taskbody>
 </task>
