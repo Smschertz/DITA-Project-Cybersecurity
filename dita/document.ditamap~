@@ -63,10 +63,8 @@
               type="reference"/>
   </topicref>
 
-  <topicref href="Password_C_PasswordGuidelines_JB.dita" navtitle="Password"
+  <topicref href="Password_C_AccountSecurity_JB.dita" navtitle="Password"
             type="concept">
-    <topicref href="Password_C_AccountSecurity_JB.dita" type="concept"/>
-
     <topicref href="Password_T_InitialPasswordSetup_JB.dita" type="task"/>
 
     <topicref href="Password_T_ResettingPassword_JB.dita" type="task"/>
