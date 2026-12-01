@@ -49,6 +49,8 @@
     <topicref href="Password_T_InitialPasswordSetup_JB.dita" type="task"/>
 
     <topicref href="Password_T_ResettingPassword_JB.dita" type="task"/>
+
+    <topicref href="Password_C_PasswordGuidelines_JB.dita"/>
   </topicref>
 
   <topicref href="2FA_C_AccountSecurity_JB.dita"
