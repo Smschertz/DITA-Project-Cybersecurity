@@ -15,10 +15,8 @@
               type="concept"/>
   </topicref>
 
-  <topicref href="Network_C_On-campusWirelessNetworks_JB.dita"
-            navtitle="Network Connectivity" type="concept">
-    <topicref href="Network_T_HowtoConnecttoEDURoam_JB.dita" type="task"/>
-  </topicref>
+  <topicref href="Network_T_HowtoConnecttoEDURoam.dita"
+            navtitle="Network Connectivity" type="concept"/>
 
   <topicref href="VPN_C1_WhatAreVPNFeatures_SD.dita" navtitle="VPN"
             type="concept">
@@ -63,10 +61,8 @@
               type="reference"/>
   </topicref>
 
-  <topicref href="Password_C_PasswordGuidelines_JB.dita" navtitle="Password"
+  <topicref href="Password_C_AccountSecurity_JB.dita" navtitle="Password"
             type="concept">
-    <topicref href="Password_C_AccountSecurity_JB.dita" type="concept"/>
-
     <topicref href="Password_T_InitialPasswordSetup_JB.dita" type="task"/>
 
     <topicref href="Password_T_ResettingPassword_JB.dita" type="task"/>
