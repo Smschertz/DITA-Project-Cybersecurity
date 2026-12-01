@@ -18,15 +18,14 @@
     <p>There are three main wireless networks offered around campus: ncsu,
     ncsu-guest, and eduroam.</p>
 
-    <p>NC State strongly encourages you to enroll your device in <xref
-    href="Network_T_HowtoConnecttoEDURoam_JB.dita"> eduroam if your
+    <p>NC State strongly encourages you to enroll your device in <xref format="dita" href="Network_T_HowtoConnecttoEDURoam_JB.dita"> eduroam if your
     device is eligible</xref> (e.g., laptops, phones, and tablets). The
     eduroam network is secure and encrypted. You can connect devices that
     aren't eligible to connect to eduroam (e.g., gaming consoles, smart TVs,
     and other multimedia devices) to the ncsu network. The ncsu network is
     unencrypted and should not be used for sensitive work.</p>
 
-    <p>See <xref href="VPN_C1_WhatAreVPNFeatures_SD.dita">NC State VPN
+    <p>See <xref format="dita" href="VPN_C1_WhatAreVPNFeatures_SD.dita">NC State VPN
     Features</xref>for accessing sensitive information on NC State's
     network</p>
   </conbody>
