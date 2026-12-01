@@ -35,7 +35,7 @@
 
       <step>
         <cmd>Need additional help? <info>
-            <p><xref href="Phishing_R_ContactHelpDesk_JB.dita">Reach out to
+            <p><xref format="dita" href="Phishing_R_ContactHelpDesk_JB.dita">Reach out to
             IT</xref>.</p>
           </info></cmd>
       </step>
