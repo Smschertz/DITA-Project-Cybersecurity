@@ -12,8 +12,6 @@
             type="concept">
     <topicref href="Phishing_T_ReportingPhishing_JB.dita" type="task"/>
 
-    <topicref href="Phishing_T_ChangingYourPassword_JB.dita" type="task"/>
-
     <topicref href="Phishing_R_ContactHelpDesk_JB.dita" type="reference"/>
   </topicref>
 
@@ -50,7 +48,9 @@
 
     <topicref href="Password_T_ResettingPassword_JB.dita" type="task"/>
 
-    <topicref href="Password_C_PasswordGuidelines_JB.dita"/>
+    <topicref href="Password_T_ChangingPassword_JB.dita" type="task"/>
+
+    <topicref href="Password_C_PasswordGuidelines_JB.dita" type="concept"/>
   </topicref>
 
   <topicref href="2FA_C_AccountSecurity_JB.dita"
