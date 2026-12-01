@@ -124,8 +124,10 @@
     <topicref href="VPN_T2_HowToConnectToTheNCStateVPN_SD.dita" type="task"/>
   </topicref>
 
-  <topicref href="Network_T_HowtoConnecttoEDURoam_JB.dita"
-            navtitle="Network Connectivity" type="concept"/>
+  <topicref href="Network_C_NetworkConnection_JB.dita"
+            navtitle="Network Connectivity" type="concept">
+    <topicref href="Network_T_HowtoConnecttoEDURoam_JB.dita" type="task"/>
+  </topicref>
 
   <reltable>
     <relheader>
