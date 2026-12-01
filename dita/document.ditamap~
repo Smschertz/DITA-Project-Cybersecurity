@@ -69,8 +69,6 @@
 
     <topicref href="Password_T_InitialPasswordSetup_JB.dita" type="task"/>
 
-    <topicref href="Password_T_ChangingPassword_JB.dita" type="task"/>
-
     <topicref href="Password_T_ResettingPassword_JB.dita" type="task"/>
   </topicref>
 
