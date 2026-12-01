@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+"concept.dtd">
+<concept id="2FA_C_AccountSecurity_JB">
+  <title>What is two-factor authentication (2FA)?</title>
+
+  <shortdesc>Learn about 2FA at NC State</shortdesc>
+
+  <prolog>
+    <author>JoyceLyn Bentley</author>
+
+    <source format="html"
+    href="https://duo.com/product/multi-factor-authentication-mfa/duo-mobile-app"
+    scope="external">https://duo.com/product/multi-factor-authentication-mfa/duo-mobile-app</source>
+  </prolog>
+
+  <conbody>
+    <p>Two-factor authentication is a security method that requires users to
+    verify their identity using two different authentication factors before
+    accessing an account. It protects an organization's users, their digital
+    identities, and their access to applications, data, networks, and systems
+    from threats such as phishing, credential theft, unauthorized access, and
+    account compromise.</p>
+
+    <p>All NC State users are required to enroll in Duo and use the mobile app
+    to verify their log-ins.</p>
+  </conbody>
+</concept>
