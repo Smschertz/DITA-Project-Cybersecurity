@@ -5,6 +5,10 @@
   <title>How to strengthen your device protection (endpoint security) without
   adding new tools</title>
 
+  <prolog>
+    <author>Monique McIntosh</author>
+  </prolog>
+
   <taskbody>
     <subtitle>Identity-first security</subtitle>
 
@@ -91,5 +95,9 @@
 
       <step>Eliminate exceptions that no longer serve a purpose.</step>
     </steps>
+
+    <p>Source:<xref format="html"
+    href="https://www.microsoft.com/en-us/windows/business/knowledge-center/strengthen-endpoint-security"
+    scope="external">Endpoint Security Strengthening Tips</xref></p>
   </taskbody>
 </task>

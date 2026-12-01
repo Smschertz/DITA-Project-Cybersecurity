@@ -4,6 +4,10 @@
 <task id="DataProtection_T1_HowToProtectSensitiveData_MM">
   <title>How To protect Sensitive Data</title>
 
+  <prolog>
+    <author>Monique McIntosh</author>
+  </prolog>
+
   <taskbody>
     <prereq>Here are some simple steps you can take to protect sensitive
     data:</prereq>
