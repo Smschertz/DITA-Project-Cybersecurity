@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+"concept.dtd">
+<concept id="DataProtection_C1_DataCustodians_MM">
+  <title>Who Are Data Custodians?</title>
+
+  <conbody>
+    <p>Data custodians determine what access a user should receive based on
+    their role at the university.</p>
+
+    <p>Administrative Access</p>
+
+    <p>Administrative access is separate from self-service access, which is
+    granted based on a person’s relationship to the university (example:
+    student and faculty).</p>
+
+    <p>Student Access</p>
+
+    <p>Student HUB access is granted by the Office of the Registrar. Several
+    state and federal laws require the university to establish procedures that
+    limit appropriate access to specific pieces of information that can be
+    accessed through HUB.</p>
+
+    <p>When a User Leaves or Changes Roles</p>
+
+    <p>When a user leaves, the department is responsible for informing the
+    Office of the Registrar. When a user changes on-campus roles, we remove
+    transactional HUB administrative access. The user must submit a new access
+    request based on their new role.</p>
+  </conbody>
+</concept>

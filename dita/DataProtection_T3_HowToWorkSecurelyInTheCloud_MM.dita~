@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA General Task//EN"
+"generalTask.dtd">
+<task id="DataProtection_T3_HowToWorkSecurelyInTheCloud_MM">
+  <title>How To Work Securely In The Cloud</title>
+
+  <shortdesc>Recommendations for how to work securely in the
+  cloud.</shortdesc>
+
+  <taskbody>
+    <context>If you save data somewhere other than on your device or the
+    campus network, you work in the cloud. When you check your email, edit a
+    Google Doc or post to TikTok, you’re working in the cloud. Cloud platform
+    services offer many benefits such as data sharing and collaboration, data
+    organization and file management. Additionally, it’s convenient to have
+    data synchronization across multiple devices, which allows you to access
+    your data from any device whenever you have access to the internet.
+    Working in the cloud has many benefits but can also be risky.</context>
+
+    <p>The first step in cloud security is being aware of the risks:</p>
+
+    <steps>
+      <step>
+        <cmd>Avoiding Oversharing Data </cmd>
+
+        <substep>
+          <cmd>Resist the urge to overshare especially when a cloud service
+          offers overly simple or overly complex sharing options as this makes
+          it easy to accidentally share sensitive, personal and/or university
+          data with the wrong people or groups.</cmd>
+        </substep>
+      </step>
+
+      <step>
+        <cmd>Losing Access To Data </cmd>
+      </step>
+
+      <substep>
+        <cmd>If you forget to renew your subscription to the cloud service,
+        experience a data breach or server crash there's the risk of losing
+        data forever</cmd>
+      </substep>
+
+      <step>
+        <cmd>Insufficient data privacy rights</cmd>
+
+        <substep>
+          <cmd>You may not be able to control how, when or who accesses your
+          data. Some cloud services retain the right to access and share the
+          information you store on their platform. If your cloud solution
+          doesn’t offer private encryption, you can’t protect your personal or
+          university data.</cmd>
+        </substep>
+      </step>
+
+      <step>
+        <cmd>Exposing your Data </cmd>
+
+        <substep>
+          <cmd>Once data is added to the cloud, it may be available for others
+          to see! Depending on the terms of agreement between you and the
+          cloud vendor, you may not be able to undo that exposure. For
+          example, if you post something on Facebook, anyone with permission
+          to view it may be able to download it or share it. The longer it
+          stays published, the more it is exposed. Conversely, when you work
+          in an isolated computing environment such as NC State’s Secure
+          University Research Environment (SURE), your SURE data is securely
+          contained and retractable because of the cybersecurity features
+          built into it.</cmd>
+        </substep>
+
+        <substep>
+          <cmd>Services that don't require a secure login with a strong,
+          unique password and multi-authentication, makes it easy for
+          cybercriminals to break into your account and access your sensitive
+          information. Also, if the platform doesn't use reliable encryption,
+          product testing or software patching, your data is at a high risk of
+          being breached.</cmd>
+        </substep>
+      </step>
+
+      <step>
+        <cmd>Tips to secure your data in the cloud</cmd>
+
+        <substeps>
+          <substep>
+            <cmd>Protect university data and your personal data by being
+            careful about what you share, where.</cmd>
+          </substep>
+
+          <substep>
+            <cmd>Visit the Data Classification Levels section of the Data
+            Management Framework to see how your university data is
+            classified. The classification of data will help you determine
+            what is appropriate to share or what data should be protected.
+            </cmd>
+          </substep>
+        </substeps>
+      </step>
+
+      <step>
+        <cmd>University data storage locations</cmd>
+
+        <substep>
+          <cmd>Consult the sensitivity level of your data using the Storage
+          Locations for University Data. The more sensitive the data, the more
+          restrictive the storage requirements. For example, for public data,
+          which is not sensitive (green), you have the most storage options
+          available. At the opposite end of the data-sensitivity spectrum is
+          ultra-sensitive (purple) data such as Social Security numbers; you
+          are required to store purple data only on approved storage locations
+          per Storage Locations for University Data.</cmd>
+        </substep>
+      </step>
+
+      <step>
+        <cmd>Adding Account Authentication </cmd>
+
+        <substeps>
+          <substep>
+            <cmd>Use a strong, unique passphrase that is easy to remember and
+            unlikely for others to guess.</cmd>
+          </substep>
+        </substeps>
+      </step>
+
+      <step>
+        <cmd>Activating multi-factor authentication</cmd>
+      </step>
+
+      <step>
+        <cmd>Sharing permissions</cmd>
+
+        <substep>
+          <cmd>Be specific about who has access to your information and for
+          how long. Be careful not to accidentally share sensitive data with
+          the wrong person or, much worse, allow public access.</cmd>
+        </substep>
+
+        <substep>
+          <cmd>Only allow specific people or groups to access specific files
+          or folders. Remove individuals and groups that no longer need
+          access.</cmd>
+        </substep>
+      </step>
+
+      <step>
+        <cmd>Reading Security settings</cmd>
+
+        <substep>Take the time to read through and understand the privacy and
+        security settings your cloud service offers. Be restrictive regarding
+        who else has the power to share your data. Make sure your cloud
+        solution provides a way to track who has access to your files and
+        check those permissions regularly.</substep>
+      </step>
+
+      <step>
+        <cmd>Renewing Subscriptions</cmd>
+
+        <substep>
+          <cmd>Make sure you set a reminder to renew your cloud service
+          subscription so you don’t lose access to all of the data you’ve
+          stored in the cloud.</cmd>
+        </substep>
+      </step>
+    </steps>
+  </taskbody>
+</task>
