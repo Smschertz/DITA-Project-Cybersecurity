@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN"
+"task.dtd">
+<task id="2FA_T_BypassingAuthentication_JB">
+  <title>Bypassing Authentication</title>
+
+  <prolog>
+    <author>JoyceLyn Bentley</author>
+
+    <source format="html"
+    href="https://ncsu.service-now.com/kb?id=kb_article_view&amp;sysparm_article=KB0016403"
+    source="external">https://ncsu.service-now.com/kb?id=kb_article_view&amp;sysparm_article=KB0016403</source>
+  </prolog>
+
+  <shortdesc>
+    <p>If your duo device has been lost, stolen, or otherwise can not be
+    accessed, a bypass code can be generated.</p>
+  </shortdesc>
+
+  <taskbody>
+    <p>Generating a Bypass Code</p>
+
+    <steps>
+      <step>
+        <cmd>To generate a DUO bypass code you must call the NC State Help
+        Desk at 919-515-4357 (HELP) or visit the OIT Walk-in Center located at
+        West Dunn Building, Room 101 2901 Thurman Drive Raleigh, NC 27695. The
+        center is open Monday - Friday from 8 a.m.- 5 p.m.</cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>
