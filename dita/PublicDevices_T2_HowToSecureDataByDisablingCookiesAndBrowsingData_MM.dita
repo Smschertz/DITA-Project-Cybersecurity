@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA General Task//EN"
+"generalTask.dtd">
+<task id="PublicDevices_T2_HowToSecureDataByDisablingCookiesAndBrowsingData_MM">
+  <title>How To Secure Data By Disabling Cookies And Browsing Data</title>
+
+  <shortdesc>Instructions for how to delete your cookies and browsing data
+  which is especially useful when using shared devices.</shortdesc>
+
+  <prolog>
+    <author>Monique McIntosh</author>
+
+    <source format="html"
+    href="https://support.google.com/chrome/answer/95647?hl=en&amp;co=GENIE.Platform%3DAndroid"
+    scope="external">https://support.google.com/chrome/answer/95647?hl=en&amp;co=GENIE.Platform%3DAndroid</source>
+  </prolog>
+
+  <taskbody>
+    <context><p>Understanding how cookies work allow you to control how your
+    browsing data is tracked by sites on the web. You can choose to delete
+    existing cookies, allow or block third-party cookies, and set preferences
+    for certain websites.</p> <p>Understanding cookies</p> <p> Cookies are
+    files created by websites you visit. By saving information about your
+    visit, they make your online experience easier. For example, sites can
+    keep you signed in, remember your site preferences, and give you locally
+    relevant content.</p> <p>There are 2 types of cookies:</p> <ul>
+        <li>First-party cookies are created by the site(s) you visit.</li>
+
+        <li>Third-party cookies: Created by other sites. A site you visit can
+        embed content from other sites, such as images, ads, and text. Any of
+        these sites can use third-party cookies to personalize content and
+        ads, and learn about actions you take on other sites.</li>
+      </ul> <note type="tip">Some sites may prompt you to accept or reject
+    cookies. There are other ways that sites can personalize content and ads.
+    Features like ad topics and site-suggested ads in Chrome allow sites to
+    show you personalized content. These features limit what sites and their
+    partners can learn about you. Learn more about managing these
+    features.</note></context>
+
+    <steps-unordered>
+      <step>
+        <cmd>Delete all cookies</cmd>
+
+        <info>If you delete your browsing cookies, you may get signed out of
+        sites that remember you. Your saved preferences can also be
+        deleted.</info>
+
+        <substeps>
+          <substep>
+            <cmd>On your Android device, open Chrome.</cmd>
+          </substep>
+
+          <substep>
+            <cmd>At the top right, tap More Settings</cmd>
+          </substep>
+
+          <substep>
+            <cmd>Tap Privacy and security and delete browsing data.</cmd>
+          </substep>
+
+          <substep>
+            <cmd>Next to "Time range," from the dropdown menu, choose the
+            browsing data time range you want to delete</cmd>
+          </substep>
+
+          <substep>
+            <cmd>Check Cookies and site data.</cmd>
+          </substep>
+
+          <substep>
+            <cmd>Check other items you want to delete.</cmd>
+          </substep>
+
+          <substep>
+            <cmd>To confirm, tap Delete data.</cmd>
+          </substep>
+        </substeps>
+      </step>
+
+      <step>
+        <cmd>Delete cookies from a single site</cmd>
+
+        <substeps>
+          <substep>
+            <cmd>On your Android device, open Chrome.</cmd>
+          </substep>
+
+          <substep>
+            <cmd>Go to a website.</cmd>
+          </substep>
+
+          <substep>
+            <cmd>Tap More, then Site controls and then Cookies</cmd>
+          </substep>
+
+          <substep>
+            <cmd>Next to the stored data, tap Delete.</cmd>
+          </substep>
+        </substeps>
+      </step>
+    </steps-unordered>
+  </taskbody>
+</task>
