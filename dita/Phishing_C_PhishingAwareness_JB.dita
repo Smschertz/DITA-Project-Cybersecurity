@@ -61,8 +61,9 @@
         suspected phishing.</li>
       </ul></p>
 
-    <image href="Phishing.mov">
-      <alt>Phishing email example video</alt>
-    </image>
+    <object data="media/Phishing.mov" height="360" type="video/quicktime"
+            width="640">
+      <desc>Phishing email example video</desc>
+    </object>
   </conbody>
 </concept>
